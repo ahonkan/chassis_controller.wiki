@@ -3,4 +3,4 @@ The USART console driver will enable CLI access to the low level firmware of the
 
 ## Block Diagram
 
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+[[/images/test.png|ALT TEXT]]
