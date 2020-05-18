@@ -3,4 +3,4 @@ The USART console driver will enable CLI access to the low level firmware of the
 
 ## Block Diagram
 
-[[/images/test.png|ALT TEXT]]
+[[/images/test.png|USART Driver Block Diagram]]
